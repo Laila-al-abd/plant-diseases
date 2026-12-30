@@ -1,0 +1,5 @@
+photos,group,test_photos,accuracy,biggest_class,balanced_accuracy
+Original lab photos,all photos,10709,44.9,9.2,30.1
+Original lab photos,8 pixels all background,8482,43.3,10.7,24.8
+Field-style photos,all photos,10709,12.7,9.2,5.9
+Field-style photos,8 pixels all background,8482,11.5,10.7,3.0
