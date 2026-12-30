@@ -30,6 +30,13 @@ Test: 10,709 photos of the authors' leaf-respecting test split.
 Open the notebook in Google Colab and choose `Runtime` > `Run all`. No GPU is needed.
 The full photo set is not in this repository because it is too large. The notebook rebuilds it and saves it to Google Drive.
 
+## Experiments E1 and E2: ResNet-50
+
+`notebooks/03_train_resnet50.ipynb` fine-tunes ResNet-50 (every layer learns) and tests it on the lab test photos and on 2,576 web photos ([PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset)).
+One setting chooses the training photos: the original lab photos (E1) or the photos with new backgrounds from notebook 01 (E2). It needs a GPU, and it saves the probabilities of all 38 classes for every tested photo to Google Drive.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Laila-al-abd/plant-diseases/blob/main/notebooks/03_train_resnet50.ipynb)
+
 ## Sources
 
 - PlantVillage: Mohanty, Hughes and Salathé (2016), [dataset](https://github.com/spMohanty/PlantVillage-Dataset). The leaf photos in `slide_images` are edited versions of theirs.
