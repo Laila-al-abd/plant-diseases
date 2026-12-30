@@ -5,7 +5,8 @@ Course project. The model learns from lab photos (PlantVillage) and is tested on
 ## Step 0: reproduce the paper on lab photos
 
 `notebooks/02_reproduce_paper.ipynb` trains the paper's best setup (GoogLeNet, transfer learning, colour photos) on the original PlantVillage photos.
-Target: about 99% (the paper reports 99.35%). It needs a GPU: `Runtime` > `Change runtime type` > GPU, then `Run all`.
+Result on the 10,709 lab test photos: **99.65%** accuracy, mean F1 0.9949 (paper: 99.35%, 0.9934).
+Step 7 of the notebook then tests the same network on 2,576 photos from the web ([PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset)), to check whether the accuracy drops outside the lab. It needs a GPU: `Runtime` > `Change runtime type` > GPU, then `Run all`.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Laila-al-abd/plant-diseases/blob/main/notebooks/02_reproduce_paper.ipynb)
 
