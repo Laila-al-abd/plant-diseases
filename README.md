@@ -2,6 +2,16 @@
 
 Course project. The model learns from lab photos (PlantVillage) and is tested on real-world photos (PlantDoc).
 
+## Step 0: reproduce the paper on lab photos
+
+`notebooks/02_reproduce_paper.ipynb` trains the paper's best setup (GoogLeNet, transfer learning, colour photos) on the original PlantVillage photos.
+Result on the 10,709 lab test photos: **99.65%** accuracy, mean F1 0.9949 (paper: 99.35%, 0.9934).
+Step 7 tests the same network on 2,576 photos from the web ([PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset)), without retraining: only **19.3%**. The lab score does not carry over to real-world photos.
+
+It needs a GPU: `Runtime` > `Change runtime type` > GPU, then `Run all`.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Laila-al-abd/plant-diseases/blob/main/notebooks/02_reproduce_paper.ipynb)
+
 ## Step 1: new backgrounds for the lab photos
 
 Lab photos all have a plain table behind the leaf, and a model can use that table as a shortcut.
@@ -23,7 +33,7 @@ Test: 10,709 photos of the authors' leaf-respecting test split.
 - Some cut-outs keep a little shadow or lose a small piece of leaf.
 - About 24% of the photos have no leaf number, so the split by leaf is approximate for them.
 
-## Run it
+## Run step 1
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Laila-al-abd/plant-diseases/blob/main/notebooks/01_field_backgrounds.ipynb)
 
