@@ -34,3 +34,11 @@ The full photo set is not in this repository because it is too large. The notebo
 
 - PlantVillage: Mohanty, Hughes and Salathé (2016), [dataset](https://github.com/spMohanty/PlantVillage-Dataset). The leaf photos in `slide_images` are edited versions of theirs.
 - DTD textures: Cimpoi et al. (2014), [dataset](https://www.robots.ox.ac.uk/~vgg/data/dtd/).
+- DINOv2: Oquab et al. (2023), [code and weights](https://github.com/facebookresearch/dinov2).
+
+## Experiments E3 and E4: frozen DINOv2
+
+`notebooks/04_train_dinov2.ipynb` keeps Meta's DINOv2 (ViT-S/14) frozen and trains only one linear layer on top of it. One run does both experiments: the original lab photos (E3) and the photos with new backgrounds from notebook 01 (E4).
+The split, the tests and the saved files are the same as for E1 and E2, and the notebook shows all experiments in one table. It needs a GPU.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Laila-al-abd/plant-diseases/blob/main/notebooks/04_train_dinov2.ipynb)
